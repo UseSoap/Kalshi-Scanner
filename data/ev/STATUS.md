@@ -1,6 +1,6 @@
 # EV scanner status
 
-Last run: **Sat Nov 28, 9:44 PM CT** · Odds API credits left: 439
+Last run: **Sun Nov 29, 8:13 AM CT** · Odds API credits left: 437
 
 ## Paper results
 
@@ -12,39 +12,39 @@ Last run: **Sat Nov 28, 9:44 PM CT** · Odds API credits left: 439
 
 | Sport | Pinnacle games | Not started | Kalshi games | Matched | Stale lines | +EV |
 |---|---|---|---|---|---|---|
-| NBA | 15 | 14 | 38 | 10 | 0 | 0 |
-| NHL | 6 | 2 | 50 | 2 | 0 | 0 |
+| NBA | 14 | 14 | 37 | 10 | 0 | 0 |
+| NHL | 2 | 2 | 48 | 2 | 0 | 0 |
 
 ## Board (24 contracts, best edge first)
 
 | Status | EV % | Team | Kalshi ask | Fair | Fair odds | Game | Start (CT) | Line age |
 |---|---|---|---|---|---|---|---|---|
-| no edge | -0.8 | Portland Trail Blazers | 79c | 79.6% | -389 | New Orleans Pelicans @ Portland Trail Blazers | Sun 5:10 PM | 0.2 |
-| no edge | -1.1 | Cleveland Cavaliers | 51c | 52.2% | -109 | Miami Heat @ Cleveland Cavaliers | Sun 2:40 PM | 0.2 |
-| no edge | -1.9 | New York Knicks | 69c | 69.2% | -224 | Atlanta Hawks @ New York Knicks | Sun 5:10 PM | 0.2 |
-| no edge | -2.3 | Boston Bruins | 73c | 72.7% | -266 | Vancouver Canucks @ Boston Bruins | Sun 4:00 PM | 0.1 |
-| no edge | -3.2 | Toronto Raptors | 39c | 39.4% | +154 | Denver Nuggets @ Toronto Raptors | Sun 5:10 PM | 0.2 |
-| no edge | -4.2 | Los Angeles Clippers | 42c | 41.9% | +139 | Los Angeles Clippers @ Golden State Warriors | Sun 7:40 PM | 0.2 |
-| no edge | -4.2 | Phoenix Suns | 66c | 64.7% | -183 | Phoenix Suns @ Utah Jazz | Sun 4:10 PM | 0.2 |
-| no edge | -4.8 | Golden State Warriors | 59c | 57.8% | -137 | Los Angeles Clippers @ Golden State Warriors | Sun 7:40 PM | 0.2 |
-| no edge | -4.8 | Los Angeles Lakers | 62c | 60.6% | -154 | Los Angeles Lakers @ Memphis Grizzlies | Sun 3:10 PM | 0.2 |
-| no edge | -5.2 | Minnesota Wild | 71c | 68.7% | -219 | Minnesota Wild @ Chicago Blackhawks | Sun 1:10 PM | 0.1 |
-| no edge | -5.5 | Denver Nuggets | 62c | 60.2% | -151 | Denver Nuggets @ Toronto Raptors | Sun 5:10 PM | 0.2 |
-| no edge | -5.6 | San Antonio Spurs | 65c | 62.9% | -169 | Boston Celtics @ San Antonio Spurs | Sun 3:10 PM | 0.2 |
-| no edge | -5.6 | Boston Celtics | 37c | 36.5% | +174 | Boston Celtics @ San Antonio Spurs | Sun 3:10 PM | 0.2 |
-| no edge | -5.8 | Chicago Blackhawks | 31c | 30.6% | +226 | Minnesota Wild @ Chicago Blackhawks | Sun 1:10 PM | 0.1 |
-| no edge | -6.6 | Memphis Grizzlies | 40c | 38.9% | +157 | Los Angeles Lakers @ Memphis Grizzlies | Sun 3:10 PM | 0.2 |
-| no edge | -7.8 | Miami Heat | 50c | 47.7% | +110 | Miami Heat @ Cleveland Cavaliers | Sun 2:40 PM | 0.2 |
-| no edge | -7.9 | Utah Jazz | 36c | 34.6% | +189 | Phoenix Suns @ Utah Jazz | Sun 4:10 PM | 0.2 |
-| no edge | -10.8 | Atlanta Hawks | 32c | 29.9% | +235 | Atlanta Hawks @ New York Knicks | Sun 5:10 PM | 0.2 |
-| no edge | -13.2 | Vancouver Canucks | 29c | 26.4% | +279 | Vancouver Canucks @ Boston Bruins | Sun 4:00 PM | 0.1 |
-| no edge | -19.6 | New Orleans Pelicans | 22c | 18.7% | +436 | New Orleans Pelicans @ Portland Trail Blazers | Sun 5:10 PM | 0.2 |
-| no Pinnacle line |  | Sacramento Kings | 26c |  |  | Minnesota Timberwolves @ Sacramento Kings | Sun 8:10 PM |  |
-| no Pinnacle line |  | Minnesota Timberwolves | 75c |  |  | Minnesota Timberwolves @ Sacramento Kings | Sun 8:10 PM |  |
-| no Pinnacle line |  | Orlando Magic | 38c |  |  | Orlando Magic @ Detroit Pistons | Sun 5:10 PM |  |
-| no Pinnacle line |  | Detroit Pistons | 63c |  |  | Orlando Magic @ Detroit Pistons | Sun 5:10 PM |  |
+| no edge | -2.6 | New York Knicks | 67c | 66.7% | -201 | Atlanta Hawks @ New York Knicks | Sun 5:10 PM | 0.4 |
+| no edge | -3.4 | Minnesota Timberwolves | 76c | 74.7% | -295 | Minnesota Timberwolves @ Sacramento Kings | Sun 8:10 PM | 0.4 |
+| no edge | -3.7 | Portland Trail Blazers | 80c | 78.1% | -358 | New Orleans Pelicans @ Portland Trail Blazers | Sun 5:10 PM | 0.4 |
+| no edge | -3.8 | Los Angeles Lakers | 65c | 64.1% | -178 | Los Angeles Lakers @ Memphis Grizzlies | Sun 3:10 PM | 0.4 |
+| no edge | -3.9 | Boston Bruins | 74c | 72.4% | -263 | Vancouver Canucks @ Boston Bruins | Sun 4:00 PM | 0.2 |
+| no edge | -4.1 | Minnesota Wild | 71c | 69.5% | -228 | Minnesota Wild @ Chicago Blackhawks | Sun 1:10 PM | 0.2 |
+| no edge | -4.5 | Orlando Magic | 36c | 35.9% | +178 | Orlando Magic @ Detroit Pistons | Sun 5:10 PM | 0.4 |
+| no edge | -4.6 | Phoenix Suns | 66c | 64.5% | -181 | Phoenix Suns @ Utah Jazz | Sun 4:10 PM | 0.4 |
+| no edge | -4.7 | Cleveland Cavaliers | 50c | 49.3% | +103 | Miami Heat @ Cleveland Cavaliers | Sun 2:40 PM | 0.4 |
+| no edge | -4.7 | Detroit Pistons | 65c | 63.5% | -174 | Orlando Magic @ Detroit Pistons | Sun 5:10 PM | 0.4 |
+| no edge | -4.8 | Denver Nuggets | 62c | 60.6% | -154 | Denver Nuggets @ Toronto Raptors | Sun 5:10 PM | 0.4 |
+| no edge | -5.0 | Golden State Warriors | 59c | 57.6% | -136 | Los Angeles Clippers @ Golden State Warriors | Sun 7:40 PM | 0.4 |
+| no edge | -5.0 | San Antonio Spurs | 65c | 63.2% | -172 | Boston Celtics @ San Antonio Spurs | Sun 3:10 PM | 0.4 |
+| no edge | -5.8 | Miami Heat | 52c | 50.6% | -103 | Miami Heat @ Cleveland Cavaliers | Sun 2:40 PM | 0.4 |
+| no edge | -6.2 | Boston Celtics | 37c | 36.2% | +176 | Boston Celtics @ San Antonio Spurs | Sun 3:10 PM | 0.4 |
+| no edge | -6.6 | Toronto Raptors | 40c | 38.9% | +157 | Denver Nuggets @ Toronto Raptors | Sun 5:10 PM | 0.4 |
+| no edge | -7.1 | Utah Jazz | 36c | 34.9% | +186 | Phoenix Suns @ Utah Jazz | Sun 4:10 PM | 0.4 |
+| no edge | -8.0 | Los Angeles Clippers | 44c | 42.1% | +138 | Los Angeles Clippers @ Golden State Warriors | Sun 7:40 PM | 0.4 |
+| no edge | -8.3 | Atlanta Hawks | 34c | 32.6% | +207 | Atlanta Hawks @ New York Knicks | Sun 5:10 PM | 0.4 |
+| no edge | -8.4 | Memphis Grizzlies | 37c | 35.4% | +183 | Los Angeles Lakers @ Memphis Grizzlies | Sun 3:10 PM | 0.4 |
+| no edge | -8.6 | Chicago Blackhawks | 31c | 29.7% | +237 | Minnesota Wild @ Chicago Blackhawks | Sun 1:10 PM | 0.2 |
+| no edge | -9.8 | Vancouver Canucks | 28c | 26.5% | +277 | Vancouver Canucks @ Boston Bruins | Sun 4:00 PM | 0.2 |
+| no edge | -12.6 | Sacramento Kings | 26c | 23.9% | +319 | Minnesota Timberwolves @ Sacramento Kings | Sun 8:10 PM | 0.4 |
+| no edge | -13.4 | New Orleans Pelicans | 22c | 20.1% | +398 | New Orleans Pelicans @ Portland Trail Blazers | Sun 5:10 PM | 0.4 |
 
-## Kalshi games without a Pinnacle line yet (76)
+## Kalshi games without a Pinnacle line yet (73)
 
 Usually games further out than Pinnacle has posted, or games already under way.
 
@@ -68,7 +68,6 @@ Usually games further out than Pinnacle has posted, or games already under way.
 - NBA: Sacramento wins [KXNBAGAME-26DEC02SACPHX]
 - NBA: Toronto wins [KXNBAGAME-26DEC02TORSAS]
 - NBA: Washington wins [KXNBAGAME-26DEC03WASMIA]
-- NBA: Philadelphia wins [KXNBAGAME-26NOV28PHIHOU]
 - NBA: Dallas wins [KXNBAGAME-26NOV30BOSDAL]
 - NBA: Detroit wins [KXNBAGAME-26NOV30DENDET]
 - NBA: Los Angeles L wins [KXNBAGAME-26NOV30LALHOU]
@@ -88,3 +87,4 @@ Usually games further out than Pinnacle has posted, or games already under way.
 - NHL: St. Louis wins [KXNHLGAME-26DEC02PITSTL]
 - NHL: Tampa Bay wins [KXNHLGAME-26DEC02TBMTL]
 - NHL: Winnipeg wins [KXNHLGAME-26DEC02WPGUTA]
+- NHL: Calgary wins [KXNHLGAME-26DEC03BUFCGY]
