@@ -1,6 +1,6 @@
 # EV scanner status
 
-Last run: **Wed Dec 2, 8:26 AM CT** · Odds API credits left: 496
+Last run: **Thu Dec 3, 12:49 PM CT** · Odds API credits left: 494
 
 ## Paper results
 
@@ -12,57 +12,64 @@ Last run: **Wed Dec 2, 8:26 AM CT** · Odds API credits left: 496
 
 | Sport | Pinnacle games | Not started | Kalshi games | Matched | Stale lines | +EV |
 |---|---|---|---|---|---|---|
-| NBA | 15 | 15 | 29 | 15 | 0 | 0 |
-| NHL | 3 | 3 | 51 | 3 | 0 | 0 |
+| NBA | 7 | 7 | 18 | 7 | 0 | 0 |
+| NHL | 16 | 16 | 51 | 16 | 0 | 0 |
 
-## Board (36 contracts, best edge first)
+## Board (46 contracts, best edge first)
 
 | Status | EV % | Team | Kalshi ask | Fair | Fair odds | Game | Start (CT) | Line age |
 |---|---|---|---|---|---|---|---|---|
-| no edge | -1.6 | San Antonio Spurs | 84c | 83.6% | -510 | Toronto Raptors @ San Antonio Spurs | Wed 7:10 PM | 0.2 |
-| no edge | -1.9 | Detroit Pistons | 69c | 69.2% | -224 | Memphis Grizzlies @ Detroit Pistons | Wed 6:10 PM | 0.2 |
-| no edge | -2.3 | Utah Mammoth | 54c | 54.4% | -120 | Winnipeg Jets @ Utah Mammoth | Wed 8:40 PM | 0.4 |
-| no edge | -2.4 | Phoenix Suns | 78c | 77.3% | -340 | Sacramento Kings @ Phoenix Suns | Wed 8:10 PM | 0.2 |
-| no edge | -2.6 | Boston Celtics | 84c | 82.7% | -479 | Charlotte Hornets @ Boston Celtics | Wed 6:40 PM | 0.2 |
-| no edge | -3.2 | Montréal Canadiens | 55c | 54.9% | -122 | Tampa Bay Lightning @ Montréal Canadiens | Wed 6:40 PM | 0.4 |
-| no edge | -3.2 | Pittsburgh Penguins | 44c | 44.3% | +126 | Pittsburgh Penguins @ St Louis Blues | Wed 7:10 PM | 0.4 |
-| no edge | -3.5 | New York Knicks | 73c | 71.8% | -255 | New York Knicks @ Milwaukee Bucks | Wed 7:10 PM | 0.2 |
-| no edge | -3.6 | Oklahoma City Thunder | 83c | 81.0% | -426 | Brooklyn Nets @ Oklahoma City Thunder | Wed 7:10 PM | 0.2 |
-| no edge | -3.7 | Los Angeles Lakers | 78c | 76.3% | -321 | Los Angeles Lakers @ New Orleans Pelicans | Wed 7:10 PM | 0.2 |
-| no edge | -3.8 | St Louis Blues | 56c | 55.6% | -125 | Pittsburgh Penguins @ St Louis Blues | Wed 7:10 PM | 0.4 |
-| no edge | -4.0 | Atlanta Hawks | 69c | 67.7% | -210 | Indiana Pacers @ Atlanta Hawks | Wed 7:10 PM | 0.2 |
-| no edge | -4.2 | Dallas Mavericks | 53c | 52.4% | -110 | Orlando Magic @ Dallas Mavericks | Wed 7:10 PM | 0.2 |
-| no edge | -4.6 | Minnesota Timberwolves | 67c | 65.4% | -189 | Minnesota Timberwolves @ Los Angeles Clippers | Wed 9:40 PM | 0.2 |
-| no edge | -4.6 | Orlando Magic | 48c | 47.5% | +111 | Orlando Magic @ Dallas Mavericks | Wed 7:10 PM | 0.2 |
-| no edge | -4.8 | Denver Nuggets | 69c | 67.1% | -204 | Denver Nuggets @ Philadelphia 76ers | Wed 6:10 PM | 0.2 |
-| no edge | -5.0 | Winnipeg Jets | 46c | 45.4% | +120 | Winnipeg Jets @ Utah Mammoth | Wed 8:40 PM | 0.4 |
-| no edge | -6.0 | Tampa Bay Lightning | 46c | 44.9% | +123 | Tampa Bay Lightning @ Montréal Canadiens | Wed 6:40 PM | 0.4 |
-| no edge | -6.9 | Philadelphia 76ers | 33c | 32.2% | +211 | Denver Nuggets @ Philadelphia 76ers | Wed 6:10 PM | 0.2 |
-| no edge | -7.4 | Brooklyn Nets | 18c | 17.6% | +467 | Brooklyn Nets @ Oklahoma City Thunder | Wed 7:10 PM | 0.2 |
-| no edge | -7.6 | Los Angeles Clippers | 35c | 33.8% | +196 | Minnesota Timberwolves @ Los Angeles Clippers | Wed 9:40 PM | 0.2 |
-| no edge | -8.5 | Indiana Pacers | 33c | 31.6% | +216 | Indiana Pacers @ Atlanta Hawks | Wed 7:10 PM | 0.2 |
-| no edge | -10.8 | Milwaukee Bucks | 29c | 27.2% | +268 | New York Knicks @ Milwaukee Bucks | Wed 7:10 PM | 0.2 |
-| no edge | -10.8 | Memphis Grizzlies | 32c | 29.9% | +235 | Memphis Grizzlies @ Detroit Pistons | Wed 6:10 PM | 0.2 |
-| no edge | -11.2 | New Orleans Pelicans | 24c | 22.4% | +346 | Los Angeles Lakers @ New Orleans Pelicans | Wed 7:10 PM | 0.2 |
-| no edge | -15.9 | Sacramento Kings | 24c | 21.2% | +371 | Sacramento Kings @ Phoenix Suns | Wed 8:10 PM | 0.2 |
-| no edge | -18.1 | Charlotte Hornets | 18c | 15.6% | +542 | Charlotte Hornets @ Boston Celtics | Wed 6:40 PM | 0.2 |
-| no edge | -20.7 | Toronto Raptors | 17c | 14.3% | +601 | Toronto Raptors @ San Antonio Spurs | Wed 7:10 PM | 0.2 |
+| no edge | -2.2 | Portland Trail Blazers | 79c | 78.4% | -363 | Utah Jazz @ Portland Trail Blazers | Thu 9:10 PM | 0.0 |
+| no edge | -2.3 | Vegas Golden Knights | 62c | 62.2% | -164 | Utah Mammoth @ Vegas Golden Knights | Thu 9:10 PM | 0.1 |
+| no edge | -2.4 | Nashville Predators | 64c | 64.1% | -178 | Chicago Blackhawks @ Nashville Predators | Thu 7:10 PM | 0.1 |
+| no edge | -2.5 | Carolina Hurricanes | 73c | 72.5% | -264 | Columbus Blue Jackets @ Carolina Hurricanes | Thu 6:10 PM | 0.1 |
+| no edge | -3.1 | Edmonton Oilers | 53c | 53.1% | -113 | Washington Capitals @ Edmonton Oilers | Thu 7:10 PM | 0.1 |
+| no edge | -3.2 | Utah Mammoth | 37c | 37.4% | +167 | Utah Mammoth @ Vegas Golden Knights | Thu 9:10 PM | 0.1 |
+| no edge | -3.5 | Miami Heat | 80c | 78.3% | -361 | Washington Wizards @ Miami Heat | Thu 6:40 PM | 0.0 |
+| no edge | -3.5 | Dallas Stars | 67c | 66.1% | -195 | Dallas Stars @ Seattle Kraken | Thu 9:10 PM | 0.1 |
+| no edge | -3.5 | New York Rangers | 61c | 60.4% | -153 | San Jose Sharks @ New York Rangers | Thu 6:10 PM | 0.1 |
+| no edge | -3.7 | Florida Panthers | 59c | 58.5% | -141 | Florida Panthers @ Toronto Maple Leafs | Thu 6:10 PM | 0.1 |
+| no edge | -3.9 | Minnesota Wild | 57c | 56.4% | -129 | Minnesota Wild @ Los Angeles Kings | Thu 9:10 PM | 0.1 |
+| no edge | -3.9 | Washington Capitals | 47c | 46.8% | +114 | Washington Capitals @ Edmonton Oilers | Thu 7:10 PM | 0.1 |
+| no edge | -4.0 | Philadelphia Flyers | 51c | 50.6% | -103 | New York Islanders @ Philadelphia Flyers | Thu 6:40 PM | 0.1 |
+| no edge | -4.4 | Detroit Red Wings | 44c | 43.7% | +129 | Colorado Avalanche @ Detroit Red Wings | Thu 6:10 PM | 0.1 |
+| no edge | -4.5 | Ottawa Senators | 58c | 57.0% | -133 | New Jersey Devils @ Ottawa Senators | Thu 6:10 PM | 0.1 |
+| no edge | -4.5 | Cleveland Cavaliers | 62c | 60.8% | -155 | Cleveland Cavaliers @ Chicago Bulls | Thu 7:10 PM | 0.0 |
+| no edge | -4.5 | New Jersey Devils | 43c | 42.7% | +134 | New Jersey Devils @ Ottawa Senators | Thu 6:10 PM | 0.1 |
+| no edge | -4.5 | Colorado Avalanche | 57c | 56.1% | -128 | Colorado Avalanche @ Detroit Red Wings | Thu 6:10 PM | 0.1 |
+| no edge | -4.7 | New York Islanders | 50c | 49.3% | +103 | New York Islanders @ Philadelphia Flyers | Thu 6:40 PM | 0.1 |
+| no edge | -4.7 | Chicago Bulls | 39c | 38.8% | +158 | Cleveland Cavaliers @ Chicago Bulls | Thu 7:10 PM | 0.0 |
+| no edge | -5.2 | Los Angeles Kings | 44c | 43.3% | +131 | Minnesota Wild @ Los Angeles Kings | Thu 9:10 PM | 0.1 |
+| no edge | -5.4 | Buffalo Sabres | 60c | 58.4% | -140 | Buffalo Sabres @ Calgary Flames | Thu 7:10 PM | 0.1 |
+| no edge | -5.5 | Calgary Flames | 42c | 41.3% | +142 | Buffalo Sabres @ Calgary Flames | Thu 7:10 PM | 0.1 |
+| no edge | -5.7 | Toronto Maple Leafs | 42c | 41.2% | +142 | Florida Panthers @ Toronto Maple Leafs | Thu 6:10 PM | 0.1 |
+| no edge | -6.0 | Chicago Blackhawks | 36c | 35.4% | +183 | Chicago Blackhawks @ Nashville Predators | Thu 7:10 PM | 0.1 |
+| no edge | -6.1 | San Jose Sharks | 40c | 39.1% | +156 | San Jose Sharks @ New York Rangers | Thu 6:10 PM | 0.1 |
+| no edge | -6.7 | Seattle Kraken | 34c | 33.2% | +201 | Dallas Stars @ Seattle Kraken | Thu 9:10 PM | 0.1 |
+| no edge | -8.0 | Washington Wizards | 21c | 20.4% | +390 | Washington Wizards @ Miami Heat | Thu 6:40 PM | 0.0 |
+| no edge | -10.0 | Columbus Blue Jackets | 28c | 26.5% | +278 | Columbus Blue Jackets @ Carolina Hurricanes | Thu 6:10 PM | 0.1 |
+| no edge | -16.0 | Utah Jazz | 23c | 20.4% | +391 | Utah Jazz @ Portland Trail Blazers | Thu 9:10 PM | 0.0 |
 | no Pinnacle line |  | Philadelphia 76ers | 54c |  |  | Philadelphia 76ers @ Atlanta Hawks | Fri 6:10 PM |  |
 | no Pinnacle line |  | Atlanta Hawks | 48c |  |  | Philadelphia 76ers @ Atlanta Hawks | Fri 6:10 PM |  |
-| no Pinnacle line |  | San Antonio Spurs | 74c |  |  | San Antonio Spurs @ Dallas Mavericks | Fri 8:40 PM |  |
-| no Pinnacle line |  | Dallas Mavericks | 27c |  |  | San Antonio Spurs @ Dallas Mavericks | Fri 8:40 PM |  |
-| no Pinnacle line |  | Detroit Pistons | 46c |  |  | Boston Celtics @ Detroit Pistons | Sat 6:40 PM |  |
-| no Pinnacle line |  | Boston Celtics | 55c |  |  | Boston Celtics @ Detroit Pistons | Sat 6:40 PM |  |
-| no Pinnacle line |  | Portland Trail Blazers | 67c |  |  | Memphis Grizzlies @ Portland Trail Blazers | Sat 9:10 PM |  |
-| no Pinnacle line |  | Memphis Grizzlies | 35c |  |  | Memphis Grizzlies @ Portland Trail Blazers | Sat 9:10 PM |  |
+| no Pinnacle line |  | San Antonio Spurs | 76c |  |  | San Antonio Spurs @ Dallas Mavericks | Fri 8:40 PM |  |
+| no Pinnacle line |  | Dallas Mavericks | 26c |  |  | San Antonio Spurs @ Dallas Mavericks | Fri 8:40 PM |  |
+| no Pinnacle line |  | Detroit Pistons | 45c |  |  | Boston Celtics @ Detroit Pistons | Sat 6:40 PM |  |
+| no Pinnacle line |  | Boston Celtics | 56c |  |  | Boston Celtics @ Detroit Pistons | Sat 6:40 PM |  |
+| no Pinnacle line |  | Portland Trail Blazers | 65c |  |  | Memphis Grizzlies @ Portland Trail Blazers | Sat 9:10 PM |  |
+| no Pinnacle line |  | Memphis Grizzlies | 37c |  |  | Memphis Grizzlies @ Portland Trail Blazers | Sat 9:10 PM |  |
+| no Pinnacle line |  | Vancouver Canucks | 37c |  |  | Buffalo Sabres @ Vancouver Canucks | Fri 8:10 PM |  |
+| no Pinnacle line |  | Buffalo Sabres | 65c |  |  | Buffalo Sabres @ Vancouver Canucks | Fri 8:10 PM |  |
+| no Pinnacle line |  | St Louis Blues | 71c |  |  | Chicago Blackhawks @ St Louis Blues | Fri 7:10 PM |  |
+| no Pinnacle line |  | Chicago Blackhawks | 31c |  |  | Chicago Blackhawks @ St Louis Blues | Fri 7:10 PM |  |
+| no Pinnacle line |  | Seattle Kraken | 38c |  |  | Seattle Kraken @ Anaheim Ducks | Fri 9:10 PM |  |
+| no Pinnacle line |  | Anaheim Ducks | 64c |  |  | Seattle Kraken @ Anaheim Ducks | Fri 9:10 PM |  |
+| no Pinnacle line |  | San Jose Sharks | 40c |  |  | San Jose Sharks @ New York Islanders | Fri 6:10 PM |  |
+| no Pinnacle line |  | New York Islanders | 62c |  |  | San Jose Sharks @ New York Islanders | Fri 6:10 PM |  |
 
-## Kalshi games without a Pinnacle line yet (62)
+## Kalshi games without a Pinnacle line yet (46)
 
 Usually games further out than Pinnacle has posted, or games already under way.
 
-- NBA: Cleveland wins [KXNBAGAME-26DEC03CLECHI]
-- NBA: Utah wins [KXNBAGAME-26DEC03UTAPOR]
-- NBA: Washington wins [KXNBAGAME-26DEC03WASMIA]
 - NBA: Minnesota wins [KXNBAGAME-26DEC06LACMIN]
 - NBA: Oklahoma City wins [KXNBAGAME-26DEC06LALOKC]
 - NBA: Utah wins [KXNBAGAME-26DEC06MILUTA]
@@ -74,22 +81,6 @@ Usually games further out than Pinnacle has posted, or games already under way.
 - NBA: Toronto wins [KXNBAGAME-26DEC07CHATOR]
 - NBA: New Orleans wins [KXNBAGAME-26DEC07GSWNOP]
 - NBA: Miami wins [KXNBAGAME-26DEC07MIAIND]
-- NHL: Calgary wins [KXNHLGAME-26DEC03BUFCGY]
-- NHL: Columbus wins [KXNHLGAME-26DEC03CBJCAR]
-- NHL: Nashville wins [KXNHLGAME-26DEC03CHINSH]
-- NHL: Detroit wins [KXNHLGAME-26DEC03COLDET]
-- NHL: Seattle wins [KXNHLGAME-26DEC03DALSEA]
-- NHL: Toronto wins [KXNHLGAME-26DEC03FLATOR]
-- NHL: Minnesota wins [KXNHLGAME-26DEC03MINLA]
-- NHL: Ottawa wins [KXNHLGAME-26DEC03NJOTT]
-- NHL: Philadelphia wins [KXNHLGAME-26DEC03NYIPHI]
-- NHL: San Jose wins [KXNHLGAME-26DEC03SJNYR]
-- NHL: Vegas wins [KXNHLGAME-26DEC03UTAVGK]
-- NHL: Washington wins [KXNHLGAME-26DEC03WSHEDM]
-- NHL: Vancouver wins [KXNHLGAME-26DEC04BUFVAN]
-- NHL: St. Louis wins [KXNHLGAME-26DEC04CHISTL]
-- NHL: Seattle wins [KXNHLGAME-26DEC04SEAANA]
-- NHL: San Jose wins [KXNHLGAME-26DEC04SJNYI]
 - NHL: Nashville wins [KXNHLGAME-26DEC05CBJNSH]
 - NHL: New York R wins [KXNHLGAME-26DEC05COLNYR]
 - NHL: Vancouver wins [KXNHLGAME-26DEC05DALVAN]
@@ -100,3 +91,22 @@ Usually games further out than Pinnacle has posted, or games already under way.
 - NHL: Tampa Bay wins [KXNHLGAME-26DEC05TBOTT]
 - NHL: Toronto wins [KXNHLGAME-26DEC05TORCAR]
 - NHL: Utah wins [KXNHLGAME-26DEC05UTALA]
+- NHL: Winnipeg wins [KXNHLGAME-26DEC05WPGVGK]
+- NHL: Washington wins [KXNHLGAME-26DEC05WSHCGY]
+- NHL: Seattle wins [KXNHLGAME-26DEC06BUFSEA]
+- NHL: Edmonton wins [KXNHLGAME-26DEC06EDMCHI]
+- NHL: St. Louis wins [KXNHLGAME-26DEC06NSHSTL]
+- NHL: Ottawa wins [KXNHLGAME-26DEC06OTTMTL]
+- NHL: San Jose wins [KXNHLGAME-26DEC06SJPIT]
+- NHL: Winnipeg wins [KXNHLGAME-26DEC06WPGANA]
+- NHL: Tampa Bay wins [KXNHLGAME-26DEC07CBJTB]
+- NHL: New York I wins [KXNHLGAME-26DEC07COLNYI]
+- NHL: New York R wins [KXNHLGAME-26DEC07NJNYR]
+- NHL: Washington wins [KXNHLGAME-26DEC07WSHVAN]
+- NHL: Ottawa wins [KXNHLGAME-26DEC08ANAOTT]
+- NHL: Florida wins [KXNHLGAME-26DEC08BOSFLA]
+- NHL: Pittsburgh wins [KXNHLGAME-26DEC08CHIPIT]
+- NHL: St. Louis wins [KXNHLGAME-26DEC08COLSTL]
+- NHL: Minnesota wins [KXNHLGAME-26DEC08EDMMIN]
+- NHL: Nashville wins [KXNHLGAME-26DEC08NSHCGY]
+- NHL: New York R wins [KXNHLGAME-26DEC08NYRCAR]
