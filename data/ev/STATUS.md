@@ -1,6 +1,6 @@
 # EV scanner status
 
-Last run: **Wed Dec 23, 9:13 PM CT** · Odds API credits left: 416
+Last run: **Thu Dec 24, 4:22 AM CT** · Odds API credits left: 414
 
 ## Paper results
 
@@ -12,59 +12,50 @@ Last run: **Wed Dec 23, 9:13 PM CT** · Odds API credits left: 416
 
 | Sport | Pinnacle games | Not started | Kalshi games | Matched | Stale lines | +EV |
 |---|---|---|---|---|---|---|
-| NBA | 16 | 7 | 34 | 6 | 0 | 0 |
-| NHL | 11 | 11 | 39 | 11 | 0 | 0 |
+| NBA | 5 | 5 | 26 | 5 | 0 | 0 |
+| NHL | 11 | 11 | 41 | 11 | 0 | 0 |
 
-## Board (34 contracts, best edge first)
+## Board (32 contracts, best edge first)
 
 | Status | EV % | Team | Kalshi ask | Fair | Fair odds | Game | Start (CT) | Line age |
 |---|---|---|---|---|---|---|---|---|
-| no edge | -4.1 | Golden State Warriors | 66c | 64.8% | -184 | Golden State Warriors @ Los Angeles Clippers | Wed 9:40 PM | 0.1 |
-| no edge | -5.5 | Los Angeles Clippers | 35c | 34.6% | +189 | Golden State Warriors @ Los Angeles Clippers | Wed 9:40 PM | 0.1 |
-| no Pinnacle line |  | Golden State Warriors | 48c |  |  | Denver Nuggets @ Golden State Warriors | Fri 9:30 PM |  |
-| no Pinnacle line |  | Denver Nuggets | 54c |  |  | Denver Nuggets @ Golden State Warriors | Fri 9:30 PM |  |
-| no Pinnacle line |  | Miami Heat | 34c |  |  | Miami Heat @ Boston Celtics | Fri 1:30 PM |  |
-| no Pinnacle line |  | Boston Celtics | 67c |  |  | Miami Heat @ Boston Celtics | Fri 1:30 PM |  |
-| no Pinnacle line |  | Oklahoma City Thunder | 39c |  |  | Oklahoma City Thunder @ Minnesota Timberwolves | Fri 7:00 PM |  |
-| no Pinnacle line |  | Minnesota Timberwolves | 62c |  |  | Oklahoma City Thunder @ Minnesota Timberwolves | Fri 7:00 PM |  |
-| no Pinnacle line |  | Philadelphia 76ers | 30c |  |  | Philadelphia 76ers @ Los Angeles Lakers | Fri 4:00 PM |  |
-| no Pinnacle line |  | Los Angeles Lakers | 71c |  |  | Philadelphia 76ers @ Los Angeles Lakers | Fri 4:00 PM |  |
-| no Pinnacle line |  | San Antonio Spurs | 62c |  |  | San Antonio Spurs @ New York Knicks | Fri 11:00 AM |  |
-| no Pinnacle line |  | New York Knicks | 39c |  |  | San Antonio Spurs @ New York Knicks | Fri 11:00 AM |  |
+| no edge | -3.9 | Boston Celtics | 68c | 66.8% | -201 | Miami Heat @ Boston Celtics | Fri 1:30 PM | 0.0 |
+| no edge | -4.3 | San Antonio Spurs | 65c | 63.7% | -176 | San Antonio Spurs @ New York Knicks | Fri 11:00 AM | 0.0 |
+| no edge | -4.5 | Minnesota Timberwolves | 66c | 64.5% | -182 | Oklahoma City Thunder @ Minnesota Timberwolves | Fri 7:00 PM | 0.0 |
+| no edge | -5.1 | Oklahoma City Thunder | 35c | 34.7% | +188 | Oklahoma City Thunder @ Minnesota Timberwolves | Fri 7:00 PM | 0.0 |
+| no edge | -5.3 | New York Knicks | 36c | 35.6% | +181 | San Antonio Spurs @ New York Knicks | Fri 11:00 AM | 0.0 |
+| no edge | -6.3 | Miami Heat | 33c | 32.4% | +209 | Miami Heat @ Boston Celtics | Fri 1:30 PM | 0.0 |
+| no Pinnacle line |  | Golden State Warriors | 42c |  |  | Denver Nuggets @ Golden State Warriors | Fri 9:30 PM |  |
+| no Pinnacle line |  | Denver Nuggets | 60c |  |  | Denver Nuggets @ Golden State Warriors | Fri 9:30 PM |  |
+| no Pinnacle line |  | Philadelphia 76ers | 42c |  |  | Philadelphia 76ers @ Los Angeles Lakers | Fri 4:00 PM |  |
+| no Pinnacle line |  | Los Angeles Lakers | 59c |  |  | Philadelphia 76ers @ Los Angeles Lakers | Fri 4:00 PM |  |
 | no Pinnacle line |  | Washington Capitals | 64c |  |  | Columbus Blue Jackets @ Washington Capitals | Sat 7:00 PM |  |
-| no Pinnacle line |  | Columbus Blue Jackets | 37c |  |  | Columbus Blue Jackets @ Washington Capitals | Sat 7:00 PM |  |
+| no Pinnacle line |  | Columbus Blue Jackets | 38c |  |  | Columbus Blue Jackets @ Washington Capitals | Sat 7:00 PM |  |
 | no Pinnacle line |  | Nashville Predators | 59c |  |  | Detroit Red Wings @ Nashville Predators | Sat 6:00 PM |  |
 | no Pinnacle line |  | Detroit Red Wings | 42c |  |  | Detroit Red Wings @ Nashville Predators | Sat 6:00 PM |  |
 | no Pinnacle line |  | New Jersey Devils | 57c |  |  | New Jersey Devils @ Buffalo Sabres | Sat 6:00 PM |  |
-| no Pinnacle line |  | Buffalo Sabres | 44c |  |  | New Jersey Devils @ Buffalo Sabres | Sat 6:00 PM |  |
+| no Pinnacle line |  | Buffalo Sabres | 45c |  |  | New Jersey Devils @ Buffalo Sabres | Sat 6:00 PM |  |
 | no Pinnacle line |  | New York Islanders | 47c |  |  | New York Islanders @ Boston Bruins | Sat 6:00 PM |  |
-| no Pinnacle line |  | Boston Bruins | 54c |  |  | New York Islanders @ Boston Bruins | Sat 6:00 PM |  |
+| no Pinnacle line |  | Boston Bruins | 55c |  |  | New York Islanders @ Boston Bruins | Sat 6:00 PM |  |
 | no Pinnacle line |  | Pittsburgh Penguins | 25c |  |  | Pittsburgh Penguins @ Carolina Hurricanes | Sat 6:00 PM |  |
-| no Pinnacle line |  | Carolina Hurricanes | 77c |  |  | Pittsburgh Penguins @ Carolina Hurricanes | Sat 6:00 PM |  |
+| no Pinnacle line |  | Carolina Hurricanes | 76c |  |  | Pittsburgh Penguins @ Carolina Hurricanes | Sat 6:00 PM |  |
 | no Pinnacle line |  | Tampa Bay Lightning | 46c |  |  | Tampa Bay Lightning @ Florida Panthers | Sat 5:00 PM |  |
 | no Pinnacle line |  | Florida Panthers | 55c |  |  | Tampa Bay Lightning @ Florida Panthers | Sat 5:00 PM |  |
-| no Pinnacle line |  | Toronto Maple Leafs | 37c |  |  | Toronto Maple Leafs @ Montréal Canadiens | Sat 6:00 PM |  |
+| no Pinnacle line |  | Toronto Maple Leafs | 38c |  |  | Toronto Maple Leafs @ Montréal Canadiens | Sat 6:00 PM |  |
 | no Pinnacle line |  | Montréal Canadiens | 64c |  |  | Toronto Maple Leafs @ Montréal Canadiens | Sat 6:00 PM |  |
 | no Pinnacle line |  | Utah Mammoth | 52c |  |  | Utah Mammoth @ Los Angeles Kings | Sat 9:00 PM |  |
-| no Pinnacle line |  | Los Angeles Kings | 49c |  |  | Utah Mammoth @ Los Angeles Kings | Sat 9:00 PM |  |
+| no Pinnacle line |  | Los Angeles Kings | 50c |  |  | Utah Mammoth @ Los Angeles Kings | Sat 9:00 PM |  |
 | no Pinnacle line |  | Vancouver Canucks | 39c |  |  | Vancouver Canucks @ Calgary Flames | Sat 9:00 PM |  |
 | no Pinnacle line |  | Calgary Flames | 62c |  |  | Vancouver Canucks @ Calgary Flames | Sat 9:00 PM |  |
 | no Pinnacle line |  | Vegas Golden Knights | 61c |  |  | Vegas Golden Knights @ San Jose Sharks | Sat 9:00 PM |  |
 | no Pinnacle line |  | San Jose Sharks | 40c |  |  | Vegas Golden Knights @ San Jose Sharks | Sat 9:00 PM |  |
-| no Pinnacle line |  | Winnipeg Jets | 36c |  |  | Winnipeg Jets @ Minnesota Wild | Sat 6:00 PM |  |
+| no Pinnacle line |  | Winnipeg Jets | 35c |  |  | Winnipeg Jets @ Minnesota Wild | Sat 6:00 PM |  |
 | no Pinnacle line |  | Minnesota Wild | 67c |  |  | Winnipeg Jets @ Minnesota Wild | Sat 6:00 PM |  |
 
-## Kalshi games without a Pinnacle line yet (56)
+## Kalshi games without a Pinnacle line yet (51)
 
 Usually games further out than Pinnacle has posted, or games already under way.
 
-- NBA: Sacramento wins [KXNBAGAME-26DEC23DALSAC]
-- NBA: Los Angeles L wins [KXNBAGAME-26DEC23DENLAL]
-- NBA: Phoenix wins [KXNBAGAME-26DEC23INDPHX]
-- NBA: Minnesota wins [KXNBAGAME-26DEC23MINMIL]
-- NBA: Oklahoma City wins [KXNBAGAME-26DEC23OKCNOP]
-- NBA: Portland wins [KXNBAGAME-26DEC23PORBOS]
-- NBA: Toronto wins [KXNBAGAME-26DEC23TORMEM]
 - NBA: Charlotte wins [KXNBAGAME-26DEC26CHAATL]
 - NBA: Detroit wins [KXNBAGAME-26DEC26DETCHI]
 - NBA: Utah wins [KXNBAGAME-26DEC26INDUTA]
@@ -98,3 +89,10 @@ Usually games further out than Pinnacle has posted, or games already under way.
 - NHL: Vancouver wins [KXNHLGAME-26DEC28LAVAN]
 - NHL: Nashville wins [KXNHLGAME-26DEC28NSHFLA]
 - NHL: Winnipeg wins [KXNHLGAME-26DEC28SJWPG]
+- NHL: Tampa Bay wins [KXNHLGAME-26DEC28TBCAR]
+- NHL: Vegas wins [KXNHLGAME-26DEC28VGKMIN]
+- NHL: Pittsburgh wins [KXNHLGAME-26DEC29CARPIT]
+- NHL: Montreal wins [KXNHLGAME-26DEC29CBJMTL]
+- NHL: Ottawa wins [KXNHLGAME-26DEC29DALOTT]
+- NHL: New York R wins [KXNHLGAME-26DEC29DETNYR]
+- NHL: Utah wins [KXNHLGAME-26DEC29NJUTA]
