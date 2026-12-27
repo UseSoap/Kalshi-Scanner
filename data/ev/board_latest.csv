@@ -1,33 +1,39 @@
 status,ev_pct,sport,team,kalshi_ask_c,fair_prob,fair_american,game,start_utc,line_age_min,sharp_books,sharp_decimal,fair_multiplicative,fair_additive,fair_power,fair_shin,ticker,event_ticker
-no edge,-2.31,NBA,Dallas Mavericks,57.0,0.5736,-135,Phoenix Suns @ Dallas Mavericks,2026-12-27T01:10:00Z,0.2,pinnacle,1.71,0.5736,0.575,0.5757,0.575,KXNBAGAME-26DEC26PHXDAL-DAL,KXNBAGAME-26DEC26PHXDAL
-no edge,-2.61,NBA,Detroit Pistons,63.0,0.6295,-170,Detroit Pistons @ Chicago Bulls,2026-12-27T01:10:00Z,0.2,pinnacle,1.56,0.6295,0.6318,0.633,0.6318,KXNBAGAME-26DEC26DETCHI-DET,KXNBAGAME-26DEC26DETCHI
-no edge,-2.84,NBA,Memphis Grizzlies,78.0,0.7695,-334,Memphis Grizzlies @ Los Angeles Clippers,2026-12-27T03:40:00Z,0.2,pinnacle,1.27,0.7695,0.7758,0.779,0.7758,KXNBAGAME-26DEC26MEMLAC-MEM,KXNBAGAME-26DEC26MEMLAC
-no edge,-3.14,NHL,Calgary Flames,62.0,0.6165,-161,Vancouver Canucks @ Calgary Flames,2026-12-27T03:00:00Z,0.0,pinnacle,1.58,0.6165,0.6196,0.6211,0.6196,KXNHLGAME-26DEC26VANCGY-CGY,KXNHLGAME-26DEC26VANCGY
-no edge,-3.58,NHL,Washington Capitals,63.0,0.6232,-165,Columbus Blue Jackets @ Washington Capitals,2026-12-27T01:00:00Z,0.0,pinnacle,1.56,0.6232,0.6267,0.6284,0.6267,KXNHLGAME-26DEC26CBJWSH-WSH,KXNHLGAME-26DEC26CBJWSH
-no edge,-3.78,NHL,Vegas Golden Knights,61.0,0.6029,-152,Vegas Golden Knights @ San Jose Sharks,2026-12-27T03:00:00Z,0.0,pinnacle,1.62,0.6029,0.6054,0.6066,0.6054,KXNHLGAME-26DEC26VGKSJ-VGK,KXNHLGAME-26DEC26VGKSJ
-no edge,-4.38,NHL,Los Angeles Kings,46.0,0.4565,+119,Utah Mammoth @ Los Angeles Kings,2026-12-27T03:00:00Z,0.0,pinnacle,2.13,0.458,0.457,0.4565,0.457,KXNHLGAME-26DEC26UTALA-LA,KXNHLGAME-26DEC26UTALA
-no edge,-4.47,NHL,Utah Mammoth,55.0,0.542,-118,Utah Mammoth @ Los Angeles Kings,2026-12-27T03:00:00Z,0.0,pinnacle,1.8,0.542,0.543,0.5435,0.543,KXNHLGAME-26DEC26UTALA-UTA,KXNHLGAME-26DEC26UTALA
-no edge,-5.11,NBA,Phoenix Suns,43.0,0.4243,+136,Phoenix Suns @ Dallas Mavericks,2026-12-27T01:10:00Z,0.2,pinnacle,2.3,0.4264,0.425,0.4243,0.425,KXNBAGAME-26DEC26PHXDAL-PHX,KXNBAGAME-26DEC26PHXDAL
-no edge,-5.61,NHL,San Jose Sharks,40.0,0.3934,+154,Vegas Golden Knights @ San Jose Sharks,2026-12-27T03:00:00Z,0.0,pinnacle,2.46,0.3971,0.3946,0.3934,0.3946,KXNHLGAME-26DEC26VGKSJ-SJ,KXNHLGAME-26DEC26VGKSJ
-no edge,-6.29,NHL,Columbus Blue Jackets,38.0,0.3716,+169,Columbus Blue Jackets @ Washington Capitals,2026-12-27T01:00:00Z,0.0,pinnacle,2.58,0.3768,0.3733,0.3716,0.3733,KXNHLGAME-26DEC26CBJWSH-CBJ,KXNHLGAME-26DEC26CBJWSH
-no edge,-6.83,NHL,Vancouver Canucks,39.0,0.3789,+164,Vancouver Canucks @ Calgary Flames,2026-12-27T03:00:00Z,0.0,pinnacle,2.54,0.3835,0.3804,0.3789,0.3804,KXNHLGAME-26DEC26VANCGY-VAN,KXNHLGAME-26DEC26VANCGY
-no edge,-7.43,NBA,Chicago Bulls,38.0,0.367,+172,Detroit Pistons @ Chicago Bulls,2026-12-27T01:10:00Z,0.2,pinnacle,2.65,0.3705,0.3682,0.367,0.3682,KXNBAGAME-26DEC26DETCHI-CHI,KXNBAGAME-26DEC26DETCHI
-no edge,-8.82,NBA,Los Angeles Clippers,23.0,0.221,+352,Memphis Grizzlies @ Los Angeles Clippers,2026-12-27T03:40:00Z,0.2,pinnacle,4.24,0.2305,0.2242,0.221,0.2242,KXNBAGAME-26DEC26MEMLAC-LAC,KXNBAGAME-26DEC26MEMLAC
-no Pinnacle line,,NBA,Oklahoma City Thunder,13.0,,,Oklahoma City Thunder @ Houston Rockets,2026-12-27T20:40:00Z,,,,,,,,KXNBAGAME-26DEC27OKCHOU-OKC,KXNBAGAME-26DEC27OKCHOU
-no Pinnacle line,,NBA,Houston Rockets,88.0,,,Oklahoma City Thunder @ Houston Rockets,2026-12-27T20:40:00Z,,,,,,,,KXNBAGAME-26DEC27OKCHOU-HOU,KXNBAGAME-26DEC27OKCHOU
-no Pinnacle line,,NBA,Washington Wizards,17.0,,,Washington Wizards @ Cleveland Cavaliers,2026-12-27T23:10:00Z,,,,,,,,KXNBAGAME-26DEC27WASCLE-WAS,KXNBAGAME-26DEC27WASCLE
-no Pinnacle line,,NBA,Cleveland Cavaliers,83.0,,,Washington Wizards @ Cleveland Cavaliers,2026-12-27T23:10:00Z,,,,,,,,KXNBAGAME-26DEC27WASCLE-CLE,KXNBAGAME-26DEC27WASCLE
-no Pinnacle line,,NHL,New Jersey Devils,64.0,,,Boston Bruins @ New Jersey Devils,2026-12-28T00:10:00Z,,,,,,,,KXNHLGAME-26DEC27BOSNJ-NJ,KXNHLGAME-26DEC27BOSNJ
-no Pinnacle line,,NHL,Boston Bruins,37.0,,,Boston Bruins @ New Jersey Devils,2026-12-28T00:10:00Z,,,,,,,,KXNHLGAME-26DEC27BOSNJ-BOS,KXNHLGAME-26DEC27BOSNJ
-no Pinnacle line,,NHL,Colorado Avalanche,62.0,,,Colorado Avalanche @ Anaheim Ducks,2026-12-28T01:10:00Z,,,,,,,,KXNHLGAME-26DEC27COLANA-COL,KXNHLGAME-26DEC27COLANA
-no Pinnacle line,,NHL,Anaheim Ducks,39.0,,,Colorado Avalanche @ Anaheim Ducks,2026-12-28T01:10:00Z,,,,,,,,KXNHLGAME-26DEC27COLANA-ANA,KXNHLGAME-26DEC27COLANA
-no Pinnacle line,,NHL,Montréal Canadiens,51.0,,,Dallas Stars @ Montréal Canadiens,2026-12-28T00:10:00Z,,,,,,,,KXNHLGAME-26DEC27DALMTL-MTL,KXNHLGAME-26DEC27DALMTL
-no Pinnacle line,,NHL,Dallas Stars,50.0,,,Dallas Stars @ Montréal Canadiens,2026-12-28T00:10:00Z,,,,,,,,KXNHLGAME-26DEC27DALMTL-DAL,KXNHLGAME-26DEC27DALMTL
-no Pinnacle line,,NHL,Edmonton Oilers,62.0,,,Edmonton Oilers @ Columbus Blue Jackets,2026-12-27T23:10:00Z,,,,,,,,KXNHLGAME-26DEC27EDMCBJ-EDM,KXNHLGAME-26DEC27EDMCBJ
-no Pinnacle line,,NHL,Columbus Blue Jackets,39.0,,,Edmonton Oilers @ Columbus Blue Jackets,2026-12-27T23:10:00Z,,,,,,,,KXNHLGAME-26DEC27EDMCBJ-CBJ,KXNHLGAME-26DEC27EDMCBJ
-no Pinnacle line,,NHL,St Louis Blues,55.0,,,New York Rangers @ St Louis Blues,2026-12-27T22:10:00Z,,,,,,,,KXNHLGAME-26DEC27NYRSTL-STL,KXNHLGAME-26DEC27NYRSTL
-no Pinnacle line,,NHL,New York Rangers,47.0,,,New York Rangers @ St Louis Blues,2026-12-27T22:10:00Z,,,,,,,,KXNHLGAME-26DEC27NYRSTL-NYR,KXNHLGAME-26DEC27NYRSTL
-no Pinnacle line,,NHL,Ottawa Senators,64.0,,,Ottawa Senators @ New York Islanders,2026-12-28T00:10:00Z,,,,,,,,KXNHLGAME-26DEC27OTTNYI-OTT,KXNHLGAME-26DEC27OTTNYI
-no Pinnacle line,,NHL,New York Islanders,37.0,,,Ottawa Senators @ New York Islanders,2026-12-28T00:10:00Z,,,,,,,,KXNHLGAME-26DEC27OTTNYI-NYI,KXNHLGAME-26DEC27OTTNYI
-no Pinnacle line,,NHL,Philadelphia Flyers,59.0,,,Philadelphia Flyers @ Chicago Blackhawks,2026-12-27T20:10:00Z,,,,,,,,KXNHLGAME-26DEC27PHICHI-PHI,KXNHLGAME-26DEC27PHICHI
-no Pinnacle line,,NHL,Chicago Blackhawks,43.0,,,Philadelphia Flyers @ Chicago Blackhawks,2026-12-27T20:10:00Z,,,,,,,,KXNHLGAME-26DEC27PHICHI-CHI,KXNHLGAME-26DEC27PHICHI
+no edge,-1.25,NBA,Minnesota Timberwolves,52.0,0.5308,-113,Minnesota Timberwolves @ Golden State Warriors,2026-12-28T01:40:00Z,0.0,pinnacle,1.83,0.5308,0.5317,0.5321,0.5317,KXNBAGAME-26DEC27MINGSW-MIN,KXNBAGAME-26DEC27MINGSW
+no edge,-1.36,NBA,Cleveland Cavaliers,81.0,0.8096,-425,Washington Wizards @ Cleveland Cavaliers,2026-12-27T23:10:00Z,0.0,pinnacle,1.19,0.8096,0.8214,0.8279,0.8214,KXNBAGAME-26DEC27WASCLE-CLE,KXNBAGAME-26DEC27WASCLE
+no edge,-3.03,NHL,New York Rangers,46.0,0.4629,+116,New York Rangers @ St Louis Blues,2026-12-27T22:10:00Z,0.0,pinnacle,2.1,0.4643,0.4634,0.4629,0.4634,KXNHLGAME-26DEC27NYRSTL-NYR,KXNHLGAME-26DEC27NYRSTL
+no edge,-3.17,NBA,Denver Nuggets,79.0,0.7762,-347,Indiana Pacers @ Denver Nuggets,2026-12-28T01:10:00Z,0.0,pinnacle,1.24,0.7762,0.7869,0.7928,0.7869,KXNBAGAME-26DEC27INDDEN-DEN,KXNBAGAME-26DEC27INDDEN
+no edge,-3.53,NBA,Miami Heat,78.0,0.764,-324,Charlotte Hornets @ Miami Heat,2026-12-27T23:10:00Z,0.0,pinnacle,1.26,0.764,0.7743,0.7798,0.7743,KXNBAGAME-26DEC27CHAMIA-MIA,KXNBAGAME-26DEC27CHAMIA
+no edge,-3.68,NHL,Philadelphia Flyers,59.0,0.5846,-141,Philadelphia Flyers @ Chicago Blackhawks,2026-12-27T20:10:00Z,0.0,pinnacle,1.67,0.5846,0.5866,0.5876,0.5866,KXNHLGAME-26DEC27PHICHI-PHI,KXNHLGAME-26DEC27PHICHI
+no edge,-3.94,NBA,Houston Rockets,90.0,0.8706,-673,Oklahoma City Thunder @ Houston Rockets,2026-12-27T20:40:00Z,0.0,pinnacle,1.11,0.8706,0.8835,0.8912,0.8835,KXNBAGAME-26DEC27OKCHOU-HOU,KXNBAGAME-26DEC27OKCHOU
+no edge,-4.11,NBA,San Antonio Spurs,68.0,0.6667,-200,Atlanta Hawks @ San Antonio Spurs,2026-12-28T00:10:00Z,0.0,pinnacle,1.45,0.6667,0.6724,0.6753,0.6724,KXNBAGAME-26DEC27ATLSAS-SAS,KXNBAGAME-26DEC27ATLSAS
+no edge,-4.11,NBA,Milwaukee Bucks,27.0,0.2721,+267,Milwaukee Bucks @ Orlando Magic,2026-12-27T23:10:00Z,0.0,pinnacle,3.42,0.283,0.2758,0.2721,0.2758,KXNBAGAME-26DEC27MILORL-MIL,KXNBAGAME-26DEC27MILORL
+no edge,-4.73,NBA,Sacramento Kings,46.0,0.4548,+120,Utah Jazz @ Sacramento Kings,2026-12-27T23:10:00Z,0.0,pinnacle,2.13,0.4566,0.4554,0.4548,0.4554,KXNBAGAME-26DEC27UTASAC-SAC,KXNBAGAME-26DEC27UTASAC
+no edge,-4.84,NBA,Orlando Magic,74.0,0.717,-253,Milwaukee Bucks @ Orlando Magic,2026-12-27T23:10:00Z,0.0,pinnacle,1.35,0.717,0.7242,0.7279,0.7242,KXNBAGAME-26DEC27MILORL-ORL,KXNBAGAME-26DEC27MILORL
+no edge,-5.21,NHL,Anaheim Ducks,39.0,0.3855,+159,Colorado Avalanche @ Anaheim Ducks,2026-12-28T01:10:00Z,0.0,pinnacle,2.51,0.3893,0.3867,0.3855,0.3867,KXNHLGAME-26DEC27COLANA-ANA,KXNHLGAME-26DEC27COLANA
+no edge,-5.51,NHL,Colorado Avalanche,63.0,0.6107,-157,Colorado Avalanche @ Anaheim Ducks,2026-12-28T01:10:00Z,0.0,pinnacle,1.6,0.6107,0.6133,0.6145,0.6133,KXNHLGAME-26DEC27COLANA-COL,KXNHLGAME-26DEC27COLANA
+no edge,-5.87,NBA,Utah Jazz,56.0,0.5434,-119,Utah Jazz @ Sacramento Kings,2026-12-27T23:10:00Z,0.0,pinnacle,1.79,0.5434,0.5446,0.5452,0.5446,KXNBAGAME-26DEC27UTASAC-UTA,KXNBAGAME-26DEC27UTASAC
+no edge,-5.95,NBA,Golden State Warriors,48.0,0.4679,+114,Minnesota Timberwolves @ Golden State Warriors,2026-12-28T01:40:00Z,0.0,pinnacle,2.07,0.4692,0.4683,0.4679,0.4683,KXNBAGAME-26DEC27MINGSW-GSW,KXNBAGAME-26DEC27MINGSW
+no edge,-6.93,NBA,Oklahoma City Thunder,11.0,0.1088,+819,Oklahoma City Thunder @ Houston Rockets,2026-12-27T20:40:00Z,0.0,pinnacle,7.47,0.1294,0.1165,0.1088,0.1165,KXNBAGAME-26DEC27OKCHOU-OKC,KXNBAGAME-26DEC27OKCHOU
+no edge,-7.2,NHL,St Louis Blues,56.0,0.5357,-115,New York Rangers @ St Louis Blues,2026-12-27T22:10:00Z,0.0,pinnacle,1.82,0.5357,0.5366,0.5371,0.5366,KXNHLGAME-26DEC27NYRSTL-STL,KXNHLGAME-26DEC27NYRSTL
+no edge,-7.78,NHL,Chicago Blackhawks,43.0,0.4124,+142,Philadelphia Flyers @ Chicago Blackhawks,2026-12-27T20:10:00Z,0.0,pinnacle,2.35,0.4154,0.4134,0.4124,0.4134,KXNHLGAME-26DEC27PHICHI-CHI,KXNHLGAME-26DEC27PHICHI
+no edge,-8.72,NBA,Atlanta Hawks,34.0,0.3247,+208,Atlanta Hawks @ San Antonio Spurs,2026-12-28T00:10:00Z,0.0,pinnacle,2.9,0.3333,0.3276,0.3247,0.3276,KXNBAGAME-26DEC27ATLSAS-ATL,KXNBAGAME-26DEC27ATLSAS
+no edge,-9.16,NBA,Charlotte Hornets,23.0,0.2202,+354,Charlotte Hornets @ Miami Heat,2026-12-27T23:10:00Z,0.0,pinnacle,4.08,0.236,0.2257,0.2202,0.2257,KXNBAGAME-26DEC27CHAMIA-CHA,KXNBAGAME-26DEC27CHAMIA
+no edge,-14.53,NBA,Indiana Pacers,23.0,0.2072,+383,Indiana Pacers @ Denver Nuggets,2026-12-28T01:10:00Z,0.0,pinnacle,4.3,0.2238,0.2131,0.2072,0.2131,KXNBAGAME-26DEC27INDDEN-IND,KXNBAGAME-26DEC27INDDEN
+no edge,-18.53,NBA,Washington Wizards,20.0,0.1721,+481,Washington Wizards @ Cleveland Cavaliers,2026-12-27T23:10:00Z,0.0,pinnacle,5.06,0.1904,0.1786,0.1721,0.1786,KXNBAGAME-26DEC27WASCLE-WAS,KXNBAGAME-26DEC27WASCLE
+no Pinnacle line,,NBA,New York Knicks,82.0,,,Brooklyn Nets @ New York Knicks,2026-12-27T23:10:00Z,,,,,,,,KXNBAGAME-26DEC27BKNNYK-NYK,KXNBAGAME-26DEC27BKNNYK
+no Pinnacle line,,NBA,Brooklyn Nets,19.0,,,Brooklyn Nets @ New York Knicks,2026-12-27T23:10:00Z,,,,,,,,KXNBAGAME-26DEC27BKNNYK-BKN,KXNBAGAME-26DEC27BKNNYK
+no Pinnacle line,,NBA,Memphis Grizzlies,46.0,,,Memphis Grizzlies @ Los Angeles Lakers,2026-12-28T02:10:00Z,,,,,,,,KXNBAGAME-26DEC27MEMLAL-MEM,KXNBAGAME-26DEC27MEMLAL
+no Pinnacle line,,NBA,Los Angeles Lakers,56.0,,,Memphis Grizzlies @ Los Angeles Lakers,2026-12-28T02:10:00Z,,,,,,,,KXNBAGAME-26DEC27MEMLAL-LAL,KXNBAGAME-26DEC27MEMLAL
+no Pinnacle line,,NBA,Philadelphia 76ers,77.0,,,Philadelphia 76ers @ Los Angeles Clippers,2026-12-28T02:10:00Z,,,,,,,,KXNBAGAME-26DEC27PHILAC-PHI,KXNBAGAME-26DEC27PHILAC
+no Pinnacle line,,NBA,Los Angeles Clippers,25.0,,,Philadelphia 76ers @ Los Angeles Clippers,2026-12-28T02:10:00Z,,,,,,,,KXNBAGAME-26DEC27PHILAC-LAC,KXNBAGAME-26DEC27PHILAC
+no Pinnacle line,,NBA,Portland Trail Blazers,44.0,,,Portland Trail Blazers @ Detroit Pistons,2026-12-28T00:10:00Z,,,,,,,,KXNBAGAME-26DEC27PORDET-POR,KXNBAGAME-26DEC27PORDET
+no Pinnacle line,,NBA,Detroit Pistons,57.0,,,Portland Trail Blazers @ Detroit Pistons,2026-12-28T00:10:00Z,,,,,,,,KXNBAGAME-26DEC27PORDET-DET,KXNBAGAME-26DEC27PORDET
+no Pinnacle line,,NHL,New Jersey Devils,66.0,,,Boston Bruins @ New Jersey Devils,2026-12-28T00:10:00Z,,,,,,,,KXNHLGAME-26DEC27BOSNJ-NJ,KXNHLGAME-26DEC27BOSNJ
+no Pinnacle line,,NHL,Boston Bruins,36.0,,,Boston Bruins @ New Jersey Devils,2026-12-28T00:10:00Z,,,,,,,,KXNHLGAME-26DEC27BOSNJ-BOS,KXNHLGAME-26DEC27BOSNJ
+no Pinnacle line,,NHL,Montréal Canadiens,48.0,,,Dallas Stars @ Montréal Canadiens,2026-12-28T00:10:00Z,,,,,,,,KXNHLGAME-26DEC27DALMTL-MTL,KXNHLGAME-26DEC27DALMTL
+no Pinnacle line,,NHL,Dallas Stars,53.0,,,Dallas Stars @ Montréal Canadiens,2026-12-28T00:10:00Z,,,,,,,,KXNHLGAME-26DEC27DALMTL-DAL,KXNHLGAME-26DEC27DALMTL
+no Pinnacle line,,NHL,Edmonton Oilers,63.0,,,Edmonton Oilers @ Columbus Blue Jackets,2026-12-27T23:10:00Z,,,,,,,,KXNHLGAME-26DEC27EDMCBJ-EDM,KXNHLGAME-26DEC27EDMCBJ
+no Pinnacle line,,NHL,Columbus Blue Jackets,38.0,,,Edmonton Oilers @ Columbus Blue Jackets,2026-12-27T23:10:00Z,,,,,,,,KXNHLGAME-26DEC27EDMCBJ-CBJ,KXNHLGAME-26DEC27EDMCBJ
+no Pinnacle line,,NHL,Ottawa Senators,65.0,,,Ottawa Senators @ New York Islanders,2026-12-28T00:10:00Z,,,,,,,,KXNHLGAME-26DEC27OTTNYI-OTT,KXNHLGAME-26DEC27OTTNYI
+no Pinnacle line,,NHL,New York Islanders,36.0,,,Ottawa Senators @ New York Islanders,2026-12-28T00:10:00Z,,,,,,,,KXNHLGAME-26DEC27OTTNYI-NYI,KXNHLGAME-26DEC27OTTNYI
