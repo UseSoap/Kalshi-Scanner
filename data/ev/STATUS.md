@@ -1,6 +1,6 @@
 # EV scanner status
 
-Last run: **Thu Dec 31, 9:47 PM CT** · Odds API credits left: 498
+Last run: **Fri Jan 1, 7:37 AM CT** · Odds API credits left: 496
 
 ## Paper results
 
@@ -12,41 +12,40 @@ Last run: **Thu Dec 31, 9:47 PM CT** · Odds API credits left: 498
 
 | Sport | Pinnacle games | Not started | Kalshi games | Matched | Stale lines | +EV |
 |---|---|---|---|---|---|---|
-| NBA | 8 | 6 | 33 | 6 | 0 | 0 |
-| NHL | 6 | 5 | 54 | 5 | 0 | 0 |
+| NBA | 6 | 6 | 32 | 6 | 0 | 0 |
+| NHL | 5 | 5 | 54 | 5 | 0 | 0 |
 
 ## Board (22 contracts, best edge first)
 
 | Status | EV % | Team | Kalshi ask | Fair | Fair odds | Game | Start (CT) | Line age |
 |---|---|---|---|---|---|---|---|---|
-| no edge | -2.4 | Houston Rockets | 88c | 86.6% | -647 | Dallas Mavericks @ Houston Rockets | Fri 7:40 PM | 0.0 |
-| no edge | -2.5 | Nashville Predators | 46c | 46.6% | +115 | Florida Panthers @ Nashville Predators | Fri 1:10 PM | 0.0 |
-| no edge | -2.7 | Boston Celtics | 74c | 73.3% | -274 | Boston Celtics @ Utah Jazz | Fri 8:40 PM | 0.0 |
-| no edge | -2.9 | Boston Bruins | 58c | 58.0% | -138 | Boston Bruins @ Chicago Blackhawks | Fri 2:10 PM | 0.0 |
-| no edge | -3.4 | Philadelphia Flyers | 50c | 50.0% | -100 | Philadelphia Flyers @ San Jose Sharks | Fri 3:10 PM | 0.0 |
-| no edge | -3.5 | Pittsburgh Penguins | 35c | 35.3% | +183 | Minnesota Wild @ Pittsburgh Penguins | Fri 5:10 PM | 0.0 |
-| no edge | -4.3 | New Jersey Devils | 58c | 57.1% | -133 | New Jersey Devils @ Anaheim Ducks | Fri 3:10 PM | 0.0 |
-| no edge | -4.7 | Anaheim Ducks | 43c | 42.6% | +135 | New Jersey Devils @ Anaheim Ducks | Fri 3:10 PM | 0.0 |
-| no edge | -5.1 | Minnesota Wild | 66c | 64.1% | -179 | Minnesota Wild @ Pittsburgh Penguins | Fri 5:10 PM | 0.0 |
-| no edge | -5.2 | San Jose Sharks | 51c | 50.0% | -100 | Philadelphia Flyers @ San Jose Sharks | Fri 3:10 PM | 0.0 |
-| no edge | -6.0 | Florida Panthers | 55c | 53.3% | -114 | Florida Panthers @ Nashville Predators | Fri 1:10 PM | 0.0 |
-| no edge | -6.8 | Chicago Blackhawks | 43c | 41.7% | +140 | Boston Bruins @ Chicago Blackhawks | Fri 2:10 PM | 0.0 |
-| no edge | -10.1 | Utah Jazz | 27c | 25.5% | +292 | Boston Celtics @ Utah Jazz | Fri 8:40 PM | 0.0 |
-| no edge | -25.8 | Dallas Mavericks | 14c | 11.0% | +807 | Dallas Mavericks @ Houston Rockets | Fri 7:40 PM | 0.0 |
-| no Pinnacle line |  | Toronto Raptors | 75c |  |  | Los Angeles Clippers @ Toronto Raptors | Fri 6:40 PM |  |
-| no Pinnacle line |  | Los Angeles Clippers | 26c |  |  | Los Angeles Clippers @ Toronto Raptors | Fri 6:40 PM |  |
-| no Pinnacle line |  | Orlando Magic | 33c |  |  | Orlando Magic @ Detroit Pistons | Fri 6:40 PM |  |
-| no Pinnacle line |  | Detroit Pistons | 68c |  |  | Orlando Magic @ Detroit Pistons | Fri 6:40 PM |  |
-| no Pinnacle line |  | Philadelphia 76ers | 83c |  |  | Philadelphia 76ers @ Milwaukee Bucks | Fri 7:10 PM |  |
-| no Pinnacle line |  | Milwaukee Bucks | 18c |  |  | Philadelphia 76ers @ Milwaukee Bucks | Fri 7:10 PM |  |
-| no Pinnacle line |  | Washington Wizards | 15c |  |  | San Antonio Spurs @ Washington Wizards | Fri 4:10 PM |  |
-| no Pinnacle line |  | San Antonio Spurs | 85c |  |  | San Antonio Spurs @ Washington Wizards | Fri 4:10 PM |  |
+| no edge | -1.4 | Detroit Pistons | 71c | 71.5% | -250 | Orlando Magic @ Detroit Pistons | Fri 6:40 PM | 4.6 |
+| no edge | -2.2 | Houston Rockets | 87c | 85.9% | -609 | Dallas Mavericks @ Houston Rockets | Fri 7:40 PM | 0.3 |
+| no edge | -3.7 | New Jersey Devils | 57c | 56.6% | -130 | New Jersey Devils @ Anaheim Ducks | Fri 3:10 PM | 0.2 |
+| no edge | -3.8 | Nashville Predators | 46c | 45.9% | +118 | Florida Panthers @ Nashville Predators | Fri 1:10 PM | 0.2 |
+| no edge | -4.2 | Philadelphia 76ers | 84c | 81.4% | -438 | Philadelphia 76ers @ Milwaukee Bucks | Fri 7:10 PM | 0.3 |
+| no edge | -4.2 | San Jose Sharks | 53c | 52.4% | -110 | Philadelphia Flyers @ San Jose Sharks | Fri 3:10 PM | 0.2 |
+| no edge | -4.3 | Boston Bruins | 58c | 57.1% | -133 | Boston Bruins @ Chicago Blackhawks | Fri 2:10 PM | 0.2 |
+| no edge | -4.4 | San Antonio Spurs | 86c | 83.0% | -490 | San Antonio Spurs @ Washington Wizards | Fri 4:10 PM | 0.3 |
+| no edge | -4.4 | Minnesota Wild | 67c | 65.5% | -190 | Minnesota Wild @ Pittsburgh Penguins | Fri 5:10 PM | 0.2 |
+| no edge | -4.5 | Toronto Raptors | 77c | 74.8% | -296 | Los Angeles Clippers @ Toronto Raptors | Fri 6:40 PM | 0.3 |
+| no edge | -4.6 | Philadelphia Flyers | 48c | 47.5% | +111 | Philadelphia Flyers @ San Jose Sharks | Fri 3:10 PM | 0.2 |
+| no edge | -4.6 | Pittsburgh Penguins | 34c | 33.9% | +195 | Minnesota Wild @ Pittsburgh Penguins | Fri 5:10 PM | 0.2 |
+| no edge | -4.7 | Chicago Blackhawks | 43c | 42.6% | +135 | Boston Bruins @ Chicago Blackhawks | Fri 2:10 PM | 0.2 |
+| no edge | -4.9 | Boston Celtics | 78c | 75.3% | -305 | Boston Celtics @ Utah Jazz | Fri 8:40 PM | 0.3 |
+| no edge | -4.9 | Florida Panthers | 55c | 53.9% | -117 | Florida Panthers @ Nashville Predators | Fri 1:10 PM | 0.2 |
+| no edge | -5.6 | Anaheim Ducks | 44c | 43.2% | +132 | New Jersey Devils @ Anaheim Ducks | Fri 3:10 PM | 0.2 |
+| no edge | -5.8 | Washington Wizards | 15c | 15.0% | +568 | San Antonio Spurs @ Washington Wizards | Fri 4:10 PM | 0.3 |
+| no edge | -7.9 | Milwaukee Bucks | 17c | 16.6% | +504 | Philadelphia 76ers @ Milwaukee Bucks | Fri 7:10 PM | 0.3 |
+| no edge | -8.1 | Utah Jazz | 24c | 23.2% | +331 | Boston Celtics @ Utah Jazz | Fri 8:40 PM | 0.3 |
+| no edge | -9.4 | Los Angeles Clippers | 25c | 23.8% | +319 | Los Angeles Clippers @ Toronto Raptors | Fri 6:40 PM | 0.3 |
+| no edge | -13.1 | Orlando Magic | 30c | 27.4% | +266 | Orlando Magic @ Detroit Pistons | Fri 6:40 PM | 4.6 |
+| no edge | -16.5 | Dallas Mavericks | 14c | 12.4% | +707 | Dallas Mavericks @ Houston Rockets | Fri 7:40 PM | 0.3 |
 
-## Kalshi games without a Pinnacle line yet (76)
+## Kalshi games without a Pinnacle line yet (75)
 
 Usually games further out than Pinnacle has posted, or games already under way.
 
-- NBA: Phoenix wins [KXNBAGAME-26DEC31NYKPHX]
 - NBA: Golden State wins [KXNBAGAME-27JAN02BKNGSW]
 - NBA: Portland wins [KXNBAGAME-27JAN02BOSPOR]
 - NBA: Cleveland wins [KXNBAGAME-27JAN02CLECHA]
@@ -73,7 +72,6 @@ Usually games further out than Pinnacle has posted, or games already under way.
 - NBA: Portland wins [KXNBAGAME-27JAN04NYKPOR]
 - NBA: Miami wins [KXNBAGAME-27JAN05MEMMIA]
 - NBA: New York wins [KXNBAGAME-27JAN06NYKGSW]
-- NHL: New York R wins [KXNHLGAME-26DEC31NYRDAL]
 - NHL: Columbus wins [KXNHLGAME-27JAN02BOSCBJ]
 - NHL: Tampa Bay wins [KXNHLGAME-27JAN02BUFTB]
 - NHL: Winnipeg wins [KXNHLGAME-27JAN02CGYWPG]
@@ -86,3 +84,5 @@ Usually games further out than Pinnacle has posted, or games already under way.
 - NHL: Seattle wins [KXNHLGAME-27JAN02NYISEA]
 - NHL: Washington wins [KXNHLGAME-27JAN02OTTWSH]
 - NHL: St. Louis wins [KXNHLGAME-27JAN02STLMIN]
+- NHL: Toronto wins [KXNHLGAME-27JAN02TORSJ]
+- NHL: Vancouver wins [KXNHLGAME-27JAN02VANUTA]
